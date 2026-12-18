@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日英语文献 · 内容源</title>
+<style>
+  :root { --ink:#1b1b1f; --mute:#6b6b76; --line:#e7e7ee; --accent:#3b6ef6; }
+  * { box-sizing:border-box; }
+  body { margin:0; padding:32px 20px 64px; font:15px/1.65 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif;
+         color:var(--ink); background:#fafafc; }
+  .wrap { max-width:760px; margin:0 auto; }
+  h1 { font-size:22px; margin:0 0 6px; }
+  .sub { color:var(--mute); font-size:13px; margin-bottom:24px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; padding:20px; margin-bottom:16px; }
+  .row { display:flex; justify-content:space-between; align-items:baseline; gap:12px;
+         padding:11px 0; border-bottom:1px dashed var(--line); }
+  .row:last-child { border-bottom:0; }
+  .date { font-weight:600; font-variant-numeric:tabular-nums; }
+  .meta { color:var(--mute); font-size:13px; }
+  a { color:var(--accent); text-decoration:none; }
+  a:hover { text-decoration:underline; }
+  code { font:13px/1.5 ui-monospace,Consolas,monospace; background:#f2f3f7; padding:2px 6px; border-radius:5px; }
+  .tag { display:inline-block; font-size:12px; color:#25613a; background:#e8f6ee; padding:1px 8px; border-radius:999px; }
+  .err { color:#b3261e; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>每日英语文献 · 内容源</h1>
+  <div class="sub">App 通过 <code>manifest.json</code> 拉取清单，按日期增量下载 <code>packs/&lt;日期&gt;/articles.json</code>；图片在同目录 <code>images/</code>。</div>
+
+  <div class="card" id="summary">
+    <div class="row"><span class="date">加载中…</span></div>
+  </div>
+
+  <div class="card">
+    <div class="row"><span>清单</span><a href="manifest.json">manifest.json</a></div>
+    <div class="row"><span>最新日期包</span><a id="latestLink" href="manifest.json">—</a></div>
+    <div class="row"><span>格式</span><span class="meta">schema: daily-english-literature-content-pack / v1</span></div>
+  </div>
+
+  <div class="card" id="dates"><div class="row"><span class="meta">按日期</span></div></div>
+</div>
+
+<script>
+(async () => {
+  const el = document.getElementById('summary');
+  const datesEl = document.getElementById('dates');
+  const latestLink = document.getElementById('latestLink');
+  try {
+    const r = await fetch('manifest.json?t=' + Date.now(), { cache: 'no-store' });
+    if (!r.ok) throw new Error('HTTP ' + r.status);
+    const m = await r.json();
+    const days = (m.packs || []).slice().sort((a, b) => (a.date < b.date ? 1 : -1));
+    el.innerHTML =
+      '<div class="row"><span class="date">最新：' + m.latest + '</span><span class="tag">共 ' + m.totalCount + ' 篇 / ' + (m.dates || []).length + ' 天</span></div>' +
+      '<div class="row"><span class="meta">生成时间</span><span class="meta">' + (m.generatedAt || '—') + '</span></div>';
+    latestLink.href = 'packs/' + m.latest + '/articles.json';
+    latestLink.textContent = 'packs/' + m.latest + '/articles.json';
+    datesEl.innerHTML = '<div class="row"><span class="meta">按日期</span></div>' + days.map(p =>
+      '<div class="row"><span class="date">' + p.date + '</span>' +
+      '<span class="meta">' + p.count + ' 篇 · ' + (p.bytes / 1024 / 1024).toFixed(2) + ' MB · ' +
+      '<a href="' + p.file + '">articles.json</a></span></div>').join('');
+  } catch (e) {
+    el.innerHTML = '<div class="row"><span class="err">读取 manifest.json 失败：' + e.message +
+      '</span></div><div class="row"><span class="meta">如果你刚 push，等 1 分钟左右 Pages 部署完成再刷新。</span></div>';
+  }
+})();
+</script>
+</body>
+</html>

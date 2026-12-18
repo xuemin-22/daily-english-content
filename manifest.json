@@ -1,0 +1,64 @@
+{
+  "schema": "daily-english-literature-content-pack",
+  "schemaVersion": 1,
+  "name": "每日英语文献",
+  "generatedAt": "2026-12-18T16:45:35+08:00",
+  "latest": "2026-12-18",
+  "dates": [
+    "2026-12-17",
+    "2026-12-18"
+  ],
+  "totalCount": 239,
+  "packs": [
+    {
+      "date": "2026-12-17",
+      "file": "packs/2026-12-17/articles.json",
+      "count": 133,
+      "counts": {
+        "proverb": 1,
+        "story": 10,
+        "web": 89,
+        "pdf": 33
+      },
+      "bytes": 1259467,
+      "sha256": "e993d817f004d9d112f80caac52a6bee8295942e3dd36beed534dac563e19e7c"
+    },
+    {
+      "date": "2026-12-18",
+      "file": "packs/2026-12-18/articles.json",
+      "count": 106,
+      "counts": {
+        "wechat": 6,
+        "proverb": 1,
+        "story": 10,
+        "web": 89
+      },
+      "bytes": 1023547,
+      "sha256": "2894d5a25931b1a899bbb83eb9259b7beb108af014348d3ce7a3907ccc90fee1"
+    }
+  ],
+  "articleSchema": {
+    "required": [
+      "id",
+      "titleEn",
+      "titleZh",
+      "source",
+      "category",
+      "level",
+      "minutes",
+      "sentences",
+      "vocab"
+    ],
+    "sentence": {
+      "en": "英文原句",
+      "zh": "中文翻译（空字符串表示可由 App 端 AI 翻译）"
+    },
+    "extra": [
+      "sourceType: web|story|proverb|pdf",
+      "sourceUrl",
+      "publishedAt",
+      "wordCount",
+      "custom"
+    ]
+  }
+}
