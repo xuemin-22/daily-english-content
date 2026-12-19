@@ -35,4 +35,4 @@ App 侧逻辑：拉 `manifest.json` → 与本地已下载日期比对 → 只�
 ## 说明
 
 内容是每日自动生成并推送的，仅用于个人学习（新闻正文与论文片段版权归原作者）。
-每天 08:00 由本地脚本 `run_daily.py` / `intake.py` 产出，再 `publish_site.py` 提交上来。
+每天 23:55（当天结束前）由本地脚本 `run_daily.py` / `intake.py` 产出，跑完自动经 `publish_site.py` 提交上来。
