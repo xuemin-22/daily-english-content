@@ -2,14 +2,15 @@
   "schema": "daily-english-literature-content-pack",
   "schemaVersion": 1,
   "name": "每日英语文献",
-  "generatedAt": "2026-12-19T23:55:46+08:00",
-  "latest": "2026-12-19",
+  "generatedAt": "2026-12-20T17:36:41+08:00",
+  "latest": "2026-12-20",
   "dates": [
     "2026-12-17",
     "2026-12-18",
-    "2026-12-19"
+    "2026-12-19",
+    "2026-12-20"
   ],
-  "totalCount": 339,
+  "totalCount": 439,
   "packs": [
     {
       "date": "2026-12-17",
@@ -48,6 +49,18 @@
       },
       "bytes": 935499,
       "sha256": "57a445ff5fa80c2b22e3535211bb656f59e3f3ecd651ae9fecbb94ae00e35cd9"
+    },
+    {
+      "date": "2026-12-20",
+      "file": "packs/2026-12-20/articles.json",
+      "count": 100,
+      "counts": {
+        "proverb": 1,
+        "story": 10,
+        "web": 89
+      },
+      "bytes": 923646,
+      "sha256": "9fce2e15b518aa6dcc65fe11a6871c395ecfb9bf44835653051574df740d87bd"
     }
   ],
   "articleSchema": {
