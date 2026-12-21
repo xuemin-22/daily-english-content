@@ -2,7 +2,7 @@
   "schema": "daily-english-literature-content-pack",
   "schemaVersion": 1,
   "name": "每日英语文献",
-  "generatedAt": "2026-12-21T14:29:56+08:00",
+  "generatedAt": "2026-12-21T14:34:15+08:00",
   "latest": "2026-12-21",
   "dates": [
     "2026-12-17",
@@ -70,8 +70,8 @@
       "counts": {
         "pdf": 1417
       },
-      "bytes": 12109276,
-      "sha256": "2b8e09edaa4f92643c2bea1f999e69b790aae8377ee2e32fd0dfebfe46e704f5"
+      "bytes": 12104843,
+      "sha256": "4b6bf28ed843d741ce3583b3041996c22f40d96e9f400cf24121909d2b9144c5"
     }
   ],
   "articleSchema": {
