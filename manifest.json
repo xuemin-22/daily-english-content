@@ -2,8 +2,8 @@
   "schema": "daily-english-literature-content-pack",
   "schemaVersion": 1,
   "name": "每日英语文献",
-  "generatedAt": "2026-12-25T00:05:50+08:00",
-  "latest": "2026-12-24",
+  "generatedAt": "2026-12-26T00:38:04+08:00",
+  "latest": "2026-12-25",
   "dates": [
     "2026-12-17",
     "2026-12-18",
@@ -12,9 +12,10 @@
     "2026-12-21",
     "2026-12-22",
     "2026-12-23",
-    "2026-12-24"
+    "2026-12-24",
+    "2026-12-25"
   ],
-  "totalCount": 2220,
+  "totalCount": 2320,
   "packs": [
     {
       "date": "2026-12-17",
@@ -26,8 +27,8 @@
         "web": 89,
         "pdf": 33
       },
-      "bytes": 1259467,
-      "sha256": "e993d817f004d9d112f80caac52a6bee8295942e3dd36beed534dac563e19e7c"
+      "bytes": 1235954,
+      "sha256": "10ff61366edeb8f2cea1b8ce6c6bf0faf5ba85a64fc27a8eea4fb7e4f3ede817"
     },
     {
       "date": "2026-12-18",
@@ -39,8 +40,8 @@
         "story": 10,
         "web": 89
       },
-      "bytes": 1023547,
-      "sha256": "2894d5a25931b1a899bbb83eb9259b7beb108af014348d3ce7a3907ccc90fee1"
+      "bytes": 1004034,
+      "sha256": "339921e76308ac28fb27871d93fc15eb375ecdfb297e91de4de54ce204399805"
     },
     {
       "date": "2026-12-19",
@@ -51,8 +52,8 @@
         "story": 10,
         "web": 89
       },
-      "bytes": 935499,
-      "sha256": "57a445ff5fa80c2b22e3535211bb656f59e3f3ecd651ae9fecbb94ae00e35cd9"
+      "bytes": 917724,
+      "sha256": "53ae0613dea8228ef23c04d1463baee534a61206409b42f307168f322f4d3277"
     },
     {
       "date": "2026-12-20",
@@ -63,8 +64,8 @@
         "story": 10,
         "web": 89
       },
-      "bytes": 939002,
-      "sha256": "2b59330510853671bc47847e0c0275c7da1be8ba0aed94be7f6265eccde9c849"
+      "bytes": 920818,
+      "sha256": "55a2f168d65b6902c44ffbed8e551a7616dbf5c9aed0260887fb465364e03510"
     },
     {
       "date": "2026-12-21",
@@ -76,8 +77,8 @@
         "web": 89,
         "pdf": 1381
       },
-      "bytes": 12699091,
-      "sha256": "2af3643ff28fafb64487525191554c1d20fecb0a04e2109443aeccd6abedcff8"
+      "bytes": 12488211,
+      "sha256": "2119e7026903b1550aa5ab9e5cc0d9f838425330b68ce834f8a5b902e2c7e851"
     },
     {
       "date": "2026-12-22",
@@ -88,8 +89,8 @@
         "story": 10,
         "web": 89
       },
-      "bytes": 972196,
-      "sha256": "f8341b8d82fd11fec338e3ee2c8b75bb9e8b0505e2f9a51ceb1b4c5dffcf2a90"
+      "bytes": 953934,
+      "sha256": "dca6630832c76725686b46d97bc06dd95107db8bbc1f8b61f2578544cace7252"
     },
     {
       "date": "2026-12-23",
@@ -100,8 +101,8 @@
         "story": 10,
         "web": 89
       },
-      "bytes": 963743,
-      "sha256": "e8d474ea01035c05ff60ade3b94dbee4848a33ebcaf08f10d5a7af3378a9925c"
+      "bytes": 945099,
+      "sha256": "320dcd9122e2a036da5f642fe2325bd55e858205eb5cac228cc9ac765374c5bf"
     },
     {
       "date": "2026-12-24",
@@ -112,8 +113,19 @@
         "story": 10,
         "web": 89
       },
-      "bytes": 934842,
-      "sha256": "1e89d1df28f0beecb6cb2cf3ec07bd397a8fc022d6581870c29b4ce2229757ce"
+      "bytes": 916953,
+      "sha256": "f7b15f2bdfaad0ba0cf0e314f5581cffb5c7aaae7e12159a229e1a190e6178fa"
+    },
+    {
+      "date": "2026-12-25",
+      "file": "packs/2026-12-25/articles.json",
+      "count": 100,
+      "counts": {
+        "story": 10,
+        "web": 90
+      },
+      "bytes": 981961,
+      "sha256": "5f5b0fffd223f2ae56cf1813a88f7a3ff14f8692fba3cbf6a7ef64e5cec71692"
     }
   ],
   "articleSchema": {
