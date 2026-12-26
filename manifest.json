@@ -2,8 +2,8 @@
   "schema": "daily-english-literature-content-pack",
   "schemaVersion": 1,
   "name": "每日英语文献",
-  "generatedAt": "2026-12-26T00:38:04+08:00",
-  "latest": "2026-12-25",
+  "generatedAt": "2026-12-27T00:24:15+08:00",
+  "latest": "2026-12-26",
   "dates": [
     "2026-12-17",
     "2026-12-18",
@@ -13,9 +13,10 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-25"
+    "2026-12-25",
+    "2026-12-26"
   ],
-  "totalCount": 2320,
+  "totalCount": 2420,
   "packs": [
     {
       "date": "2026-12-17",
@@ -126,6 +127,17 @@
       },
       "bytes": 981961,
       "sha256": "5f5b0fffd223f2ae56cf1813a88f7a3ff14f8692fba3cbf6a7ef64e5cec71692"
+    },
+    {
+      "date": "2026-12-26",
+      "file": "packs/2026-12-26/articles.json",
+      "count": 100,
+      "counts": {
+        "story": 10,
+        "web": 90
+      },
+      "bytes": 908440,
+      "sha256": "ef97e1c296b056212c9fabcb0a9c9988112d4bb0f7e5c5ca6454cdcab4c11aa7"
     }
   ],
   "articleSchema": {
